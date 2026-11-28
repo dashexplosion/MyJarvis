@@ -81,7 +81,7 @@ class GeminiClient(private val apiKey: String) {
             })
         }
 
-        val url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=$apiKey"
+        val url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key=$apiKey"
 
         val request = Request.Builder()
             .url(url)
